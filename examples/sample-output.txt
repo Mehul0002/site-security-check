@@ -1,0 +1,15 @@
+Security check for: https://example.com
+Date: 2026-12-10 10:30
+
+[OK  ] Site uses HTTPS
+[OK  ] Strict-Transport-Security (HSTS) - forces HTTPS in browsers
+[MISS] Content-Security-Policy (CSP) - helps stop XSS and code injection
+[OK  ] X-Frame-Options - helps stop clickjacking
+[MISS] X-Content-Type-Options - stops MIME type sniffing
+[MISS] Referrer-Policy - controls how much URL info is shared
+[MISS] Permissions-Policy - limits browser features like camera/mic
+[WARN] Server header is visible: 'nginx/1.18.0' (hide the version if possible)
+[OK  ] X-Powered-By header is hidden
+[OK  ] SSL is valid for 120 more days (expires 2027-04-10)
+
+Summary: 5 OK, 4 missing, 1 warnings
